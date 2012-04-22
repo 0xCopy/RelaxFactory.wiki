@@ -5,7 +5,9 @@ RelaxFactory aims to implement an efficient GWT-RIA platform for CDN edge-node a
 at the core of the RelaxFactory is a web server project called 1xio engineered to provide JDK access to runtime services while keeping the amount of memory used by the server to its thoeretical java minimum heap.  static content hosting by 1xio webserver code has been measured at as low as 12 megabytes of java heap usage with a particular build of shared IO buffers.  GWT Requestfacotry on a stateless middletier should not increase the overhead significantly, but 1xio overhead to host requestfactory is a fraction of jetty or tomcat servlet based solutions.
 
 ##   CouchDb and K/V stores
-couchdb and other key/value stores among them bdb, mongo, and redis can ultimately share a common pipeline of data with local and memcache storage layers to reduce server traffic and ensure a simple and reliable concurrency model.  complex object graphs are not addressed by this framework or persistence solutions
+couchdb and other key/value stores among them bdb, mongo, and redis can ultimately share a semantically similar pipeline of data with local and memcache storage layers to reduce server traffic and ensure a simple and reliable concurrency model.  
+
+this means that a solutions can ultimately be launched with a mix of cached and live data while consolidating RPC based content to a single cache subsumption hierarchy.
 
 ## GWT+RequestFactory 
 GWT provides a scalable RIA user interface solution for java programmers with numerous efficiencies built-in.
