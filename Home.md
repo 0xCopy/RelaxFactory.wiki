@@ -1,3 +1,3 @@
 Welcome to the RelaxFactory wiki!
 
-[Rationale](Rationale)
+[wiki/Rationale](Rationale)
