@@ -4,7 +4,7 @@ the roadmap is something like this:
 
 in the "done" column:
 * scalable java web/comet/protocol server
-* couchdb database integration
+* couchdb database integration + GWT Requestfactory integration example 
 * painless cloud server deployment 
 * google web toolkit presentation  
 * secure/httponly session cookies 
