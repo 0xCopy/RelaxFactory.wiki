@@ -16,6 +16,6 @@ in the "done" column:
 important 
 * more CRUD strategies and examples
 * email send/receive/response handling for transactions and notifications
-* enhancements #1 , #2 , #3 , #4
+* enhancements (issues #1 , #2 , #3 , #4)
 
 [Rationale](wiki/Rationale)
