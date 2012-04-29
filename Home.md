@@ -8,7 +8,7 @@ in the "done" column:
 * painless cloud server deployment 
 * google web toolkit presentation  
 * secure/httponly session cookies 
-* realtime geo-ip lookup
+* realtime embedded self-bootstrapping geo-ip lookup (memory mapped binary file index created from maxmind website )
 * oauth2 logins -- google,yahoo,facebook,twitter,ms-live, etc.  open id account support 
 
 
