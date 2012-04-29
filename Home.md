@@ -1,3 +1,21 @@
-Welcome to the RelaxFactory wiki!
+Welcome to the RelaxFactory wiki! 
+
+the roadmap is something like this:
+
+in the "done" column:
+* scalable java web/comet/protocol server
+* couchdb database integration
+* painless cloud server deployment 
+* google web toolkit presentation  
+* secure/httponly session cookies 
+* realtime geo-ip lookup
+* oauth2 logins -- google,yahoo,facebook,twitter,ms-live, etc.  open id account support 
+
+
+
+important 
+* more CRUD strategies and examples
+* email send/receive/response handling for transactions and notifications
+* enhancements #1 , #2 , #3 , #4
 
 [Rationale](wiki/Rationale)
