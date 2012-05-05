@@ -11,7 +11,7 @@ in the "done" column:
 * realtime embedded self-bootstrapping geo-ip lookup (memory mapped binary file index created from maxmind website )
 * oauth2 logins -- google,yahoo,facebook,twitter,ms-live, etc.  open id account support sample snippets
 * namespace registry for REST methods -- delegate java visitor pattern classes to intercept requests by /urlexpr/
-* couch CMS -- selective external proxy access to couchdb attachments 
+* couch CMS -- selective external proxy pass-through to couchdb attachments 
 
 
 
