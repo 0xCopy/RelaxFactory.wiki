@@ -1,5 +1,5 @@
 # Overall Rationale 
-RelaxFactory delivers an efficient GWT-RIA platform for CDN edge-node and state-full, event-based server workloads, with less emphasis on rich declarative annotation driven features and more attention to profiling, performance, and simplicity.
+RelaxFactory delivers an efficient GWT-RIA platform for CDN edge-node and state-full, asynchronous event-based server workloads, with less emphasis on rich declarative annotation driven features and more attention to profiling, performance, and simplicity.
 
 ##   Pure Java NIO webservices
 at the core of the RelaxFactory is a web server project called 1xio engineered to provide JDK access to runtime services while keeping the amount of memory used by the server to its thoeretical java minimum heap.  static content hosting by 1xio webserver code has been measured at as low as 12 megabytes of java heap usage with a particular build of shared IO buffers.  GWT Requestfacotry on a stateless middletier should not increase the overhead significantly, but 1xio overhead to host requestfactory is a fraction of jetty or tomcat servlet based solutions.
