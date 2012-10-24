@@ -1,3 +1,5 @@
+update: the GeoIP described below was the initial boot strap usecase for all of RelaxFactory's plumbing.  unfortunately due to time constraints it was not portable to the current revision of infrstructure and this is preserved as a legacy wiki page.
+
 Geoip self bootstraps and indexes a binary search binary index to the csv records.
 
 blobs are store in 
