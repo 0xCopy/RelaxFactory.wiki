@@ -4,8 +4,8 @@ Geoip self bootstraps and indexes a binary search binary index to the csv record
 
 blobs are store in 
 
-* /<prefix>geoip/current/locations.csv
-* /<prefix>geoip/current/index
+* /[prefix]geoip/current/locations.csv
+* /[prefix]geoip/current/index
 
 index is stored as a pair of 32 bit ints in java native ordering for each ordered block.  bootstrap will populate the database blobs and server initialization will reload when present. 
 
