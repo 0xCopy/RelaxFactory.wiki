@@ -5,15 +5,15 @@ the roadmap is something like this:
 in the "done" column:
 * scalable java web/comet/protocol server
 * couchdb database integration + 
-  * GWT Requestfactory integration example
-  * GWT RPC integration example
+  * GWT Requestfactory integration  
+  * GWT RPC integration  
   * Colin Alworth's GWT RPQ integration example 
 * painless cloud server deployment 
 * google web toolkit presentation  
-* oauth2 logins -- google,yahoo,facebook,twitter,ms-live, etc.  open id account support sample snippets (in couch samples)
 * namespace registry for REST methods -- delegate java visitor pattern classes to intercept requests by /urlexpr/
-* couch CMS -- selective external proxy pass-through to couchdb attachments (uri /i/*) 
-
+* Auth Filter wiki example
+* baseline Websocket initiator code suitable for custom visitors
+* PouchDB for seamless client-side storage and direct couchdb driver jsni wrapper where middle-tier is not involved, e.g. for UI content caching and site-wide lists of things
 
 important 
 * more CRUD strategies and examples
@@ -22,6 +22,5 @@ important
 retired/bitrot
 * realtime embedded self-bootstrapping geo-ip lookup (memory mapped binary file index created from maxmind website )
 * secure/httponly session cookies 
-
 
 [Rationale](wiki/Rationale)
