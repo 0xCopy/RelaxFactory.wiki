@@ -1,9 +1,16 @@
+the following happens when a brand new non-cookie request hits / of the sample project shown below.
 
-see https://gist.github.com/jnorthrup/84c5e03c8f6dfb1258c3
+![image](https://cloud.githubusercontent.com/assets/73514/3214350/f7416cec-efac-11e3-812e-ea4aca90d14a.png)
 
-for gwt, this requires 2 seperate gwt entrypoints and/or modules, one rename-to=app and one rename-to=auth if done by gwt.xml 
+this uses a webserver filter built as shown at https://gist.github.com/jnorthrup/84c5e03c8f6dfb1258c3
 
-so rpc should always be /app/something, and all authenticated features and data likewise. 
+first, anything ending in / is returned from index.html under /
 
-if the user is first hitting / then /app takes the user right to the app where a 303 will redirect if they are un-cookied with a valid session.
+/index.html is a meta referer to /app in this example.  
+
+/app is requested without a valid session cookie.  so a 303 result is returned pointing to /app, with yet another html meta-tag referer to /auth/auth.html
+
+finally, we see once /auth/auth.html is loaded that the gwt and cachable features of RelaxFactory are in play.
+
+
 
