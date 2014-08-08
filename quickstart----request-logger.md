@@ -1,3 +1,3 @@
-this uses the framework to log requests via java -ea (asserts) and close the inbound socket.  minimum viable server.
+this uses the framework to serve requests, and logs these to stderr via java -ea (asserts). minimum viable server.
 
-https://gist.github.com/jnorthrup/b23c0a4722de0e5f061b
+https://gist.github.com/jnorthrup/6010a58830bdd01d7094/revisions
