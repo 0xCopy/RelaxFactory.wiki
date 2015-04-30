@@ -2,6 +2,9 @@
    
 ![image](https://cloud.githubusercontent.com/assets/73514/7406420/aa3696d8-eeb7-11e4-9f97-029ebfaa75a0.png)
 
+UPDATED: 64b benchmark + jetty 8-> 9
+![image](https://cloud.githubusercontent.com/assets/73514/7424283/3a6a6102-ef54-11e4-872f-cec99e6fd59c.png)
+
 
 we see relaxfactory/1xio running first, consuming 1 core and change even when dispatching the numerical gruntwork to a cached threadpool executor.   some buffer allocation salvage efforts will help this test.
 
@@ -112,5 +115,4 @@ Transfer rate:			451,021.85 [Kbytes/sec] received
 ---------------------------------------------------------------
 
 Process finished with exit code 0
-
 
