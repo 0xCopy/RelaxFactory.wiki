@@ -6,7 +6,7 @@ UPDATED: 64b benchmark + jetty 8-> 9
 ![image](https://cloud.githubusercontent.com/assets/73514/7424283/3a6a6102-ef54-11e4-872f-cec99e6fd59c.png)
 
 
-we see relaxfactory/1xio running first, consuming 1 core and change even when dispatching the numerical gruntwork to a cached threadpool executor.   some buffer allocation salvage efforts will help this test.
+as we look at the cpu graph over 5 minutes we see relaxfactory/1xio running first, consuming 1 core and some background activity in the other 7 hyperthreads. 1xio currently spends no time pooling buffers and consumes the largest heap by swiftly allocating scrap content buffers.
 
 we see jetty following with a strangely uniform 50% ratio of SMT core usage.   cpu application after the caches warm up.
 
@@ -15,6 +15,9 @@ http core and netty follow respectively with better times, and all test scores c
 the lowest score throughput is 86 megs per second, that approaches saturation of optimal cat-6 gigabit ethernet per the rxf io thread.
 
 ![image](https://cloud.githubusercontent.com/assets/73514/7406967/c567324c-eec0-11e4-9d2f-b990f047f826.png)
+
+UPDATED: 64 byte content size, -server flag, -Xmx4g -- netty and HC are unchanged except for the server vm. (1.8_u31)
+![image](https://cloud.githubusercontent.com/assets/73514/7424356/f8c8d764-ef54-11e4-8e73-f1fbf1c62d31.png)
 
 
 ---------------------------------------------------------------
