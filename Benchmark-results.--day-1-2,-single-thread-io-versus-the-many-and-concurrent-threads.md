@@ -16,7 +16,7 @@ the lowest score throughput is 86 megs per second, that approaches saturation of
 
 ![image](https://cloud.githubusercontent.com/assets/73514/7406967/c567324c-eec0-11e4-9d2f-b990f047f826.png)
 
-UPDATED: 64 byte content size, -server flag, -Xmx4g -- netty and HC are unchanged except for the server vm. (1.8_u31)
+UPDATED: Jetty9, 64 byte content size, -server flag, -Xmx4g -- except for the server vm. (1.8_u31)  
 ![image](https://cloud.githubusercontent.com/assets/73514/7424356/f8c8d764-ef54-11e4-8e73-f1fbf1c62d31.png)
 
 
