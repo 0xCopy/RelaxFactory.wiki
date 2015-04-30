@@ -9,8 +9,7 @@ we see jetty following with a strangely uniform 50% ratio of SMT core usage.   c
 
 http core and netty follow respectively with better times, and all test scores corresponding to cpu load of nearly identical core content generators.
 
-https://jsfiddle.net/fnjmzpyp/
-
+the lowest score throughput is 86 megs per second, that approaches saturation of optimal cat-6 gigabit ethernet per the rxf io thread.
 
 ![image](https://cloud.githubusercontent.com/assets/73514/7406967/c567324c-eec0-11e4-9d2f-b990f047f826.png)
 
