@@ -1,0 +1,117 @@
+2k benchmark + cpu:
+   
+![image](https://cloud.githubusercontent.com/assets/73514/7406420/aa3696d8-eeb7-11e4-9f97-029ebfaa75a0.png)
+
+
+we see relaxfactory/1xio running first, consuming 1 core and change even when dispatching the numerical gruntwork to a cached threadpool executor.   some buffer allocation salvage efforts will help this test.
+
+we see jetty following with a strangely uniform 50% ratio of SMT core usage.   cpu application after the caches warm up.
+
+http core and netty follow respectively with better times, and all test scores corresponding to cpu load of nearly identical core content generators.
+
+https://jsfiddle.net/fnjmzpyp/
+
+
+![image](https://cloud.githubusercontent.com/assets/73514/7406967/c567324c-eec0-11e4-9d2f-b990f047f826.png)
+
+
+---------------------------------------------------------------
+RelaxFactory; version: almost.1
+---------------------------------------------------------------
+
+Server Software:		null
+Server Hostname:		localhost
+Server Port:			8989
+Document Path:			http://localhost:8989/rnd?c=2048
+Document Length:		2048 bytes
+
+Concurrency Level:		50
+Time taken for tests:		117.906000 seconds
+Complete requests:		5000000
+Failed requests:		0
+Write errors:			0
+Kept alive:			5000000
+Total transferred:		10240000000 bytes
+Requests per second:		42,406.66 [#/sec] (mean)
+Time per request:		1.179 [ms] (mean)
+Time per request:		0.024 [ms] (mean, across all concurrent requests)
+Transfer rate:			86,848.85 [Kbytes/sec] received
+				-1 kb/s sent
+				86,848.85 kb/s total
+---------------------------------------------------------------
+---------------------------------------------------------------
+Jetty (NIO); version: 8.1.16.v20140903
+---------------------------------------------------------------
+
+Server Software:		Jetty(8.1.16.v20140903)
+Server Hostname:		localhost
+Server Port:			8989
+Document Path:			http://localhost:8989/rnd?c=2048
+Document Length:		2048 bytes
+
+Concurrency Level:		50
+Time taken for tests:		33.530000 seconds
+Complete requests:		5000000
+Failed requests:		0
+Write errors:			0
+Kept alive:			5000000
+Total transferred:		10240000000 bytes
+Requests per second:		149,120.19 [#/sec] (mean)
+Time per request:		0.335 [ms] (mean)
+Time per request:		0.007 [ms] (mean, across all concurrent requests)
+Transfer rate:			305,398.15 [Kbytes/sec] received
+				-1 kb/s sent
+				305,398.15 kb/s total
+---------------------------------------------------------------
+---------------------------------------------------------------
+HttpCore (NIO); version: 4.4.1
+---------------------------------------------------------------
+
+Server Software:		HttpCore-NIO-Test/1.1
+Server Hostname:		localhost
+Server Port:			8989
+Document Path:			http://localhost:8989/rnd?c=2048
+Document Length:		2048 bytes
+
+Concurrency Level:		50
+Time taken for tests:		25.498000 seconds
+Complete requests:		5000000
+Failed requests:		0
+Write errors:			0
+Kept alive:			5000000
+Total transferred:		10240000000 bytes
+Requests per second:		196,093.81 [#/sec] (mean)
+Time per request:		0.255 [ms] (mean)
+Time per request:		0.005 [ms] (mean, across all concurrent requests)
+Transfer rate:			401,600.13 [Kbytes/sec] received
+				-1 kb/s sent
+				401,600.13 kb/s total
+---------------------------------------------------------------
+---------------------------------------------------------------
+Netty; version: 3.6.2
+---------------------------------------------------------------
+
+Server Software:		null
+Server Hostname:		localhost
+Server Port:			8989
+Document Path:			http://localhost:8989/rnd?c=2048
+Document Length:		2048 bytes
+
+Concurrency Level:		50
+Time taken for tests:		22.704000 seconds
+Complete requests:		5000000
+Failed requests:		0
+Write errors:			0
+Kept alive:			5000000
+Total transferred:		10240000000 bytes
+Requests per second:		220,225.51 [#/sec] (mean)
+Time per request:		0.227 [ms] (mean)
+Time per request:		0.005 [ms] (mean, across all concurrent requests)
+Transfer rate:			451,021.85 [Kbytes/sec] received
+				-1 kb/s sent
+				451,021.85 kb/s total
+---------------------------------------------------------------
+
+Process finished with exit code 0
+
+
