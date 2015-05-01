@@ -10,7 +10,8 @@
 UPDATED: 64b benchmark + jetty 8-> 9
 ![image](https://cloud.githubusercontent.com/assets/73514/7424283/3a6a6102-ef54-11e4-872f-cec99e6fd59c.png)
 
-
+UPDATED: 1xio shards in #75a68f285f9a9aa4583594e9b04ee76112964310
+![image](https://cloud.githubusercontent.com/assets/73514/7428973/17ef29e6-efae-11e4-9c18-76e1768cd666.png)
 as we look at the cpu graph over 5 minutes we see relaxfactory/1xio running first, consuming 1 core and some background activity in the other 7 hyperthreads. 1xio currently spends no time pooling buffers and consumes the largest heap by swiftly allocating scrap content buffers.
 
 we see jetty8 following with a strangely uniform 50% ratio of SMT core usage.   cpu application after the caches warm up. it appears the jetty NIO lineage of code has been deprecated.  jetty9 is not using NIO 
