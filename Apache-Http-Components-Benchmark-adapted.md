@@ -13,7 +13,7 @@ UPDATED: 64b benchmark + jetty 8-> 9
 UPDATED: 1xio shards in #75a68f285f9a9aa4583594e9b04ee76112964310
 ![image](https://cloud.githubusercontent.com/assets/73514/7428973/17ef29e6-efae-11e4-9c18-76e1768cd666.png)
 
-LATEST: 1xio 
+LATEST: 1xio pushes comparable traffic with unreported or unused CPU cycles.  1xio selector is clearly the last of the textbook NIO selectors.  the same conclusion appears when reviewing the profiler's direct buffer pool -- 0-copy chews through slabs rapidly but the size curtail undue heap thrash.  side-note 1xio selector loop consumes cpu almost entirely in the native read and write IO methods, whilst we see a proliferation of java thread syncronization and explosive cpu consumption in parralell with the other solutions.
 ![image](https://cloud.githubusercontent.com/assets/73514/7578114/51af05c0-f805-11e4-8643-854105b060ca.png)
 
 
@@ -131,4 +131,3 @@ Transfer rate:			451,021.85 [Kbytes/sec] received
 ---------------------------------------------------------------
 
 Process finished with exit code 0
-
