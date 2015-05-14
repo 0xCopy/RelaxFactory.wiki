@@ -6,6 +6,13 @@
 2k benchmark + cpu:
    
 ![image](https://cloud.githubusercontent.com/assets/73514/7406420/aa3696d8-eeb7-11e4-9f97-029ebfaa75a0.png)
+as we look at the cpu graph over 5 minutes we see relaxfactory/1xio running first, consuming 1 core and some background activity in the other 7 hyperthreads. 1xio currently spends no time pooling buffers and consumes the largest heap by swiftly allocating scrap content buffers.
+
+we see jetty8 following with a strangely uniform 50% ratio of SMT core usage.   cpu application after the caches warm up. it appears the jetty NIO lineage of code has been deprecated.  jetty9 is not using NIO 
+
+http core and netty follow respectively with better times, and all test scores corresponding to cpu load of nearly identical core content generators.
+
+the lowest score throughput is 86 megs per second, that approaches saturation of gigabit ethernet.
 
 UPDATED: 64b benchmark + jetty 8-> 9
 ![image](https://cloud.githubusercontent.com/assets/73514/7424283/3a6a6102-ef54-11e4-872f-cec99e6fd59c.png)
@@ -17,13 +24,6 @@ LATEST: 1xio pushes comparable traffic with unreported or unused CPU cycles.  1x
 ![image](https://cloud.githubusercontent.com/assets/73514/7578114/51af05c0-f805-11e4-8643-854105b060ca.png)
 
 
-as we look at the cpu graph over 5 minutes we see relaxfactory/1xio running first, consuming 1 core and some background activity in the other 7 hyperthreads. 1xio currently spends no time pooling buffers and consumes the largest heap by swiftly allocating scrap content buffers.
-
-we see jetty8 following with a strangely uniform 50% ratio of SMT core usage.   cpu application after the caches warm up. it appears the jetty NIO lineage of code has been deprecated.  jetty9 is not using NIO 
-
-http core and netty follow respectively with better times, and all test scores corresponding to cpu load of nearly identical core content generators.
-
-the lowest score throughput is 86 megs per second, that approaches saturation of gigabit ethernet.
 
 ![image](https://cloud.githubusercontent.com/assets/73514/7406967/c567324c-eec0-11e4-9d2f-b990f047f826.png)
 
